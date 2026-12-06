@@ -1,0 +1,47 @@
+{
+  "source": "https://github.com/pedroaugusto444p-hub/LP-Validada-Direct-Response",
+  "capabilities": [
+    {
+      "capability": "page",
+      "source": "client/src/pages/LandingPage.tsx",
+      "outcome": "Preserve full landing page",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "checkout",
+      "source": "External Educafacl checkout links",
+      "outcome": "All three original destinations verified via intercepted navigation; live checkout and payment not tested",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "database",
+      "source": "server/storage.ts and shared/schema.ts",
+      "outcome": "Not required for opening the static page; original unused catalog and synthetic lead endpoint not imported",
+      "status": "outside_requested_scope",
+      "next_action": null
+    },
+    {
+      "capability": "purchase_notifications",
+      "source": "Random names and cities in LandingPage.tsx",
+      "outcome": "Do not display randomly fabricated purchases",
+      "status": "excluded",
+      "next_action": null
+    },
+    {
+      "capability": "verification",
+      "source": "Local preview",
+      "outcome": "Check rendering, FAQ, carousel, and checkout navigation",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "images",
+      "source": "Original i.ibb.co image URLs",
+      "outcome": "Original URLs preserved; host timed out during verification",
+      "status": "pending",
+      "next_action": "Wait for original image host availability or provide original image files"
+    }
+  ]
+}

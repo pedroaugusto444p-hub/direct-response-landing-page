@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Sales page
+- Keep the imported sales page in the home TanStack route; shared presentation helpers live in src/components to preserve the source layout without a second router.
+- Preserve external checkout destinations; never record synthetic customer emails or display fabricated recent purchase notifications.
